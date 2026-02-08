@@ -1,0 +1,8 @@
+{
+  "name": "gemini/cli-docs",
+  "version": "0.1.0",
+  "summary": "Documentation for Gemini CLI",
+  "private": true,
+  "describes": "pkg:cli/agent-browser",
+  "docs": "docs/index.md"
+}

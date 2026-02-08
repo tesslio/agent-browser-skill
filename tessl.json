@@ -1,0 +1,12 @@
+{
+  "name": "my-project",
+  "mode": "vendored",
+  "dependencies": {
+    "tessleng/tile-creator": {
+      "version": "1.0.2"
+    },
+    "gemini/cli-docs": {
+      "source": "file:gemini-cli-tile"
+    }
+  }
+}
